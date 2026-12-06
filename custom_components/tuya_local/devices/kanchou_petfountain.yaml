@@ -109,7 +109,6 @@ entities:
         optional: true
         name: percent
   - entity: sensor
-    class: volume
     name: Water consumption
     dps:
       - id: 22
